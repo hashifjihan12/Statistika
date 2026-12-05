@@ -32,18 +32,6 @@ knitr::opts_chunk$set(
 library(knitr)
 ```
 
-<!--
-CATATAN RENDER:
-- Klik Knit -> Knit to PDF di RStudio (bukan Knit to HTML).
-- Heading memakai ## untuk bab dan ### untuk sub-bab (#### untuk bagian di bawah sub-bab).
-  Opsi pandoc_args "--shift-heading-level-by=-1" membuat ## tampil sebagai bab nomor 1, 2, 3, ...
-- Jika PDF belum bisa dibuat, jalankan sekali di console:
-  install.packages("tinytex"); tinytex::install_tinytex()
-- Praktikum ini hanya memakai base R (paket knitr hanya untuk merender tabel).
--->
-
-\newpage
-
 ## Pendahuluan
 
 **Program Studi:** Data Science | **Konteks Sesi:** Pertemuan 10 – Konsep dan Uji Hipotesis
